@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Soham Kulkarni — IT Student at PCCOE, Akurdi. Full-stack developer, AI systems builder, and automation specialist. Interactive Windows 7 themed portfolio.">
+    <title>Soham Kulkarni — Portfolio | Windows 7 Ultimate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ═══════════════════════════════════════════ -->
+    <!--              DESKTOP SURFACE               -->
+    <!-- ═══════════════════════════════════════════ -->
+    <div id="desktop">
+
+        <!-- Desktop Icons Grid -->
+        <div id="desktop-icons">
+            <div class="desktop-icon" data-window="skills-window" tabindex="0">
+                <div class="icon-img">
+                    <svg viewBox="0 0 48 48" width="48" height="48"><rect x="4" y="8" width="40" height="32" rx="2" fill="#F5D76E" stroke="#C5A028" stroke-width="1.5"/><rect x="4" y="8" width="40" height="8" rx="2" fill="#E8C840"/><path d="M4 16h40v22a2 2 0 01-2 2H6a2 2 0 01-2-2V16z" fill="#F5D76E"/></svg>
+                </div>
+                <span class="icon-label">My Skills</span>
+            </div>
+            <div class="desktop-icon" data-window="projects-window" tabindex="0">
+                <div class="icon-img">
+                    <svg viewBox="0 0 48 48" width="48" height="48"><rect x="6" y="6" width="36" height="36" rx="3" fill="#4A90D9" stroke="#336DAB" stroke-width="1.5"/><rect x="10" y="12" width="28" height="3" rx="1" fill="#fff" opacity=".7"/><rect x="10" y="18" width="28" height="3" rx="1" fill="#fff" opacity=".5"/><rect x="10" y="24" width="20" height="3" rx="1" fill="#fff" opacity=".4"/><rect x="10" y="30" width="24" height="3" rx="1" fill="#fff" opacity=".3"/></svg>
+                </div>
+                <span class="icon-label">Projects Archive</span>
+            </div>
+            <div class="desktop-icon" data-window="cmd-window" tabindex="0">
+                <div class="icon-img">
+                    <svg viewBox="0 0 48 48" width="48" height="48"><rect x="4" y="6" width="40" height="36" rx="3" fill="#1E1E1E" stroke="#555" stroke-width="1.5"/><rect x="4" y="6" width="40" height="8" rx="3" fill="#333"/><text x="8" y="12" fill="#ccc" font-size="5" font-family="monospace">C:\</text><text x="8" y="24" fill="#0f0" font-size="5" font-family="Consolas,monospace">C:\&gt;_</text></svg>
+                </div>
+                <span class="icon-label">Command Prompt</span>
+            </div>
+            <div class="desktop-icon" data-window="about-window" tabindex="0">
+                <div class="icon-img">
+                    <svg viewBox="0 0 48 48" width="48" height="48"><circle cx="24" cy="18" r="10" fill="#5DADE2" stroke="#2E86C1" stroke-width="1.5"/><path d="M10 42c0-8 6-14 14-14s14 6 14 14" fill="#5DADE2" stroke="#2E86C1" stroke-width="1.5"/><circle cx="24" cy="18" r="5" fill="#fff" opacity=".5"/></svg>
+                </div>
+                <span class="icon-label">About Me</span>
+            </div>
+        </div>
+
+        <!-- ═══════════════════════════════════════ -->
+        <!--         APPLICATION WINDOWS             -->
+        <!-- ═══════════════════════════════════════ -->
+
+        <!-- ── My Skills Window ─────────────────── -->
+        <div id="skills-window" class="app-window" style="top:60px;left:120px;width:750px;height:520px;display:none;">
+            <div class="title-bar">
+                <div class="title-bar-icon">
+                    <svg viewBox="0 0 16 16" width="16" height="16"><rect x="1" y="3" width="14" height="10" rx="1" fill="#F5D76E" stroke="#C5A028" stroke-width=".8"/></svg>
+                </div>
+                <span class="title-bar-text">My Skills — C:\Users\Soham\Skills</span>
+                <div class="title-bar-controls">
+                    <button class="btn-minimize" aria-label="Minimize">─</button>
+                    <button class="btn-maximize" aria-label="Maximize">☐</button>
+                    <button class="btn-close" aria-label="Close">✕</button>
+                </div>
+            </div>
+            <div class="window-toolbar">
+                <span class="toolbar-breadcrumb">📁 Computer &rsaquo; C: &rsaquo; Users &rsaquo; Soham &rsaquo; Skills</span>
+            </div>
+            <div class="window-body explorer-body">
+                <div class="explorer-sidebar">
+                    <div class="sidebar-section">
+                        <h4>⭐ Favorites</h4>
+                        <ul>
+                            <li class="active" data-tab="backend">Backend & DBs</li>
+                            <li data-tab="frontend">Frontend & Design</li>
+                            <li data-tab="ai">AI & Automation</li>
+                            <li data-tab="languages">Core Languages</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="explorer-content">
+                    <!-- Backend & DBs -->
+                    <div class="skill-tab active" id="tab-backend">
+                        <h3>📂 Backend & Databases</h3>
+                        <div class="skill-grid">
+                            <div class="skill-tile"><div class="skill-icon">🐍</div><span>Python (Flask)</span></div>
+                            <div class="skill-tile"><div class="skill-icon">🐬</div><span>MySQL</span></div>
+                            <div class="skill-tile"><div class="skill-icon">🍃</div><span>MongoDB</span></div>
+                            <div class="skill-tile"><div class="skill-icon">📊</div><span>Arrays & Stacks</span></div>
+                            <div class="skill-tile"><div class="skill-icon">🔗</div><span>Linked Lists</span></div>
+                            <div class="skill-tile"><div class="skill-icon">🌳</div><span>Trees & Graphs</span></div>
+                        </div>
+                    </div>
+                    <!-- Frontend & Design -->
+                    <div class="skill-tab" id="tab-frontend">
+                        <h3>🎨 Frontend & Design</h3>
+                        <div class="skill-grid">
+                            <div class="skill-tile"><div class="skill-icon">🌐</div><span>HTML5</span></div>
+                            <div class="skill-tile"><div class="skill-icon">🎨</div><span>CSS3</span></div>
+                            <div class="skill-tile"><div class="skill-icon">⚡</div><span>Vanilla JS</span></div>
+                            <div class="skill-tile"><div class="skill-icon">📱</div><span>Flutter UI</span></div>
+                        </div>
+                    </div>
+                    <!-- AI & Automation -->
+                    <div class="skill-tab" id="tab-ai">
+                        <h3>🤖 AI & Automation</h3>
+                        <div class="skill-grid">
+                            <div class="skill-tile"><div class="skill-icon">🦙</div><span>Ollama Local</span></div>
+                            <div class="skill-tile"><div class="skill-icon">🧠</div><span>Claude Code CLI</span></div>
+                            <div class="skill-tile"><div class="skill-icon">🔀</div><span>LiteLLM</span></div>
+                            <div class="skill-tile"><div class="skill-icon">⚙️</div><span>Win Services</span></div>
+                        </div>
+                    </div>
+                    <!-- Core Languages -->
+                    <div class="skill-tab" id="tab-languages">
+                        <h3>💻 Core Languages</h3>
+                        <div class="skill-grid">
+                            <div class="skill-tile"><div class="skill-icon">⚙️</div><span>C++</span></div>
+                            <div class="skill-tile"><div class="skill-icon">☕</div><span>Java</span></div>
+                            <div class="skill-tile"><div class="skill-icon">🐼</div><span>Pandas</span></div>
+                            <div class="skill-tile"><div class="skill-icon">🔢</div><span>NumPy</span></div>
+                            <div class="skill-tile"><div class="skill-icon">🤖</div><span>Scikit-learn</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="window-statusbar">
+                <span>16 items</span>
+                <span>Skill Repository</span>
+            </div>
+        </div>
+
+        <!-- ── Projects Archive Window ──────────── -->
+        <div id="projects-window" class="app-window" style="top:90px;left:200px;width:780px;height:560px;display:none;">
+            <div class="title-bar">
+                <div class="title-bar-icon">
+                    <svg viewBox="0 0 16 16" width="16" height="16"><rect x="2" y="2" width="12" height="12" rx="1.5" fill="#4A90D9" stroke="#336DAB" stroke-width=".6"/></svg>
+                </div>
+                <span class="title-bar-text">Projects Archive — C:\Users\Soham\Documents\Projects</span>
+                <div class="title-bar-controls">
+                    <button class="btn-minimize" aria-label="Minimize">─</button>
+                    <button class="btn-maximize" aria-label="Maximize">☐</button>
+                    <button class="btn-close" aria-label="Close">✕</button>
+                </div>
+            </div>
+            <div class="window-toolbar">
+                <span class="toolbar-breadcrumb">📁 Computer &rsaquo; C: &rsaquo; Users &rsaquo; Soham &rsaquo; Documents &rsaquo; Projects</span>
+            </div>
+            <div class="window-body projects-body">
+                <div class="project-card">
+                    <div class="project-card-header">
+                        <span class="project-icon">🏛️</span>
+                        <h3>Smart Donation Transparency Portal</h3>
+                    </div>
+                    <p class="project-desc">Full-stack <strong>Flask + MySQL</strong> platform enabling NGO transparency. Features role-based access controls, real-time donation tracking dashboards, and public accountability reports.</p>
+                    <div class="project-tags">
+                        <span class="tag">Flask</span><span class="tag">MySQL</span><span class="tag">RBAC</span><span class="tag">Full-Stack</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-card-header">
+                        <span class="project-icon">🤖</span>
+                        <h3>Rika AI Assistant</h3>
+                    </div>
+                    <p class="project-desc">System-integrated background listener service utilizing <strong>Edge-TTS</strong> voice synthesis, local LLM orchestration, and an interactive transparent desktop avatar overlay.</p>
+                    <div class="project-tags">
+                        <span class="tag">Python</span><span class="tag">Edge-TTS</span><span class="tag">AI</span><span class="tag">System Service</span>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-card-header">
+                        <span class="project-icon">🚨</span>
+                        <h3>Local Volunteer Registry</h3>
+                    </div>
+                    <p class="project-desc">Fast-deployment <strong>emergency response registry</strong> built natively in Flutter. Enables rapid volunteer mobilization with real-time geolocation matching and status tracking.</p>
+                    <div class="project-tags">
+                        <span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">Mobile</span><span class="tag">Emergency</span>
+                    </div>
+                </div>
+                <div class="project-card legacy">
+                    <div class="project-card-header">
+                        <span class="project-icon">📦</span>
+                        <h3>Legacy Projects</h3>
+                    </div>
+                    <p class="project-desc"><strong>Drink Mate</strong> — Smart beverage recommendation app. <strong>File Encryption System</strong> — Secure file encryption/decryption utility with custom cipher pipelines.</p>
+                    <div class="project-tags">
+                        <span class="tag">App Dev</span><span class="tag">Cryptography</span><span class="tag">Utilities</span>
+                    </div>
+                </div>
+            </div>
+            <div class="window-statusbar">
+                <span>4 items</span>
+                <span>Projects Repository</span>
+            </div>
+        </div>
+
+        <!-- ── Command Prompt Window ────────────── -->
+        <div id="cmd-window" class="app-window cmd-theme" style="top:100px;left:180px;width:720px;height:440px;display:none;">
+            <div class="title-bar cmd-titlebar">
+                <div class="title-bar-icon">
+                    <svg viewBox="0 0 16 16" width="16" height="16"><rect x="1" y="2" width="14" height="12" rx="1" fill="#1E1E1E" stroke="#666" stroke-width=".6"/><text x="3" y="10" fill="#0f0" font-size="6" font-family="monospace">&gt;_</text></svg>
+                </div>
+                <span class="title-bar-text">Command Prompt — cmd.exe</span>
+                <div class="title-bar-controls">
+                    <button class="btn-minimize" aria-label="Minimize">─</button>
+                    <button class="btn-maximize" aria-label="Maximize">☐</button>
+                    <button class="btn-close" aria-label="Close">✕</button>
+                </div>
+            </div>
+            <div class="window-body cmd-body" id="cmd-output">
+                <pre>
+Microsoft Windows [Version 6.1.7601]
+Copyright (c) 2009 Microsoft Corporation. All rights reserved.
+
+C:\Users\Soham&gt; systeminfo
+
+Host Name:                 SOHAM-PC
+OS Name:                   Microsoft Windows 7 Ultimate
+OS Version:                6.1.7601 Service Pack 1 Build 7601
+System Type:               x64-based PC
+Registered Owner:          Soham Kulkarni
+
+===============================================================
+  SYSTEM PROFILE — SOHAM KULKARNI
+===============================================================
+
+  User:         SOHAM KULKARNI
+  Institution:  Pimpri Chinchwad College of Engineering (PCCOE), Akurdi
+  Department:   Information Technology
+  PRN:          124B1F056
+  Status:       ██████████ System Active
+
+===============================================================
+  INSTALLED COMPETENCIES
+===============================================================
+
+  [✓] Full-Stack Web Development     (Flask, MySQL, HTML/CSS/JS)
+  [✓] Mobile App Development         (Flutter, Dart)
+  [✓] AI & Local LLM Orchestration    (Ollama, LiteLLM, Claude CLI)
+  [✓] Background Automation Services  (Windows Services, Edge-TTS)
+  [✓] Data Science Fundamentals       (Pandas, NumPy, Scikit-learn)
+
+C:\Users\Soham&gt; echo "Portfolio Loaded Successfully."
+"Portfolio Loaded Successfully."
+
+C:\Users\Soham&gt; <span class="cursor-blink">_</span></pre>
+            </div>
+        </div>
+
+        <!-- ── About Me Window ──────────────────── -->
+        <div id="about-window" class="app-window" style="top:70px;left:250px;width:680px;height:520px;display:none;">
+            <div class="title-bar">
+                <div class="title-bar-icon">
+                    <svg viewBox="0 0 16 16" width="16" height="16"><circle cx="8" cy="6" r="4" fill="#5DADE2" stroke="#2E86C1" stroke-width=".6"/><path d="M3 15c0-3 2-5 5-5s5 2 5 5" fill="#5DADE2" stroke="#2E86C1" stroke-width=".6"/></svg>
+                </div>
+                <span class="title-bar-text">About Me & Certifications — Soham Kulkarni</span>
+                <div class="title-bar-controls">
+                    <button class="btn-minimize" aria-label="Minimize">─</button>
+                    <button class="btn-maximize" aria-label="Maximize">☐</button>
+                    <button class="btn-close" aria-label="Close">✕</button>
+                </div>
+            </div>
+            <div class="window-body about-body">
+                <div class="about-hero">
+                    <div class="about-avatar">
+                        <svg viewBox="0 0 80 80" width="80" height="80">
+                            <defs>
+                                <linearGradient id="avatarGrad" x1="0" y1="0" x2="1" y2="1">
+                                    <stop offset="0%" stop-color="#5DADE2"/>
+                                    <stop offset="100%" stop-color="#2E86C1"/>
+                                </linearGradient>
+                            </defs>
+                            <circle cx="40" cy="40" r="38" fill="url(#avatarGrad)" stroke="#fff" stroke-width="2"/>
+                            <text x="40" y="48" text-anchor="middle" fill="#fff" font-size="28" font-family="Segoe UI, sans-serif" font-weight="bold">SK</text>
+                        </svg>
+                    </div>
+                    <div class="about-intro">
+                        <h2>Soham Kulkarni</h2>
+                        <p class="about-subtitle">Information Technology — PCCOE, Akurdi</p>
+                        <p class="about-tagline">Full-Stack Developer · AI Systems Builder · Automation Specialist</p>
+                    </div>
+                </div>
+
+                <div class="about-sections">
+                    <div class="about-section">
+                        <h3>🎓 Academic Profile</h3>
+                        <ul>
+                            <li><strong>Program:</strong> B.E. Information Technology</li>
+                            <li><strong>Institution:</strong> Pimpri Chinchwad College of Engineering (PCCOE), Akurdi</li>
+                            <li><strong>PRN:</strong> 124B1F056</li>
+                        </ul>
+                    </div>
+                    <div class="about-section">
+                        <h3>💼 Experience</h3>
+                        <div class="experience-card">
+                            <h4>Web Development Intern</h4>
+                            <p class="exp-company">My Job Grow</p>
+                            <p>Worked on production web applications, applying full-stack development skills to build responsive, data-driven interfaces and backend services.</p>
+                        </div>
+                    </div>
+                    <div class="about-section">
+                        <h3>🏆 Certifications & Achievements</h3>
+                        <div class="cert-grid">
+                            <div class="cert-card">
+                                <div class="cert-icon">🎒</div>
+                                <div>
+                                    <h4>GitHub Student Developer Pack</h4>
+                                    <p>Access to premium developer tools, cloud credits, and industry-leading platforms for student developers.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="window-statusbar">
+                <span>Profile Active</span>
+                <span>soham.kulkarni</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!--                  TASKBAR                    -->
+    <!-- ═══════════════════════════════════════════ -->
+    <div id="taskbar">
+        <button id="start-button" aria-label="Start Menu">
+            <svg viewBox="0 0 32 32" width="24" height="24">
+                <defs>
+                    <linearGradient id="startGrad" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#78C6F9"/>
+                        <stop offset="50%" stop-color="#3A8FD6"/>
+                        <stop offset="100%" stop-color="#1E5FAA"/>
+                    </linearGradient>
+                </defs>
+                <circle cx="16" cy="16" r="15" fill="url(#startGrad)" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+                <!-- Windows-like flag -->
+                <rect x="8" y="8" width="7" height="7" rx="1" fill="#F25022" opacity=".9"/>
+                <rect x="17" y="8" width="7" height="7" rx="1" fill="#7FBA00" opacity=".9"/>
+                <rect x="8" y="17" width="7" height="7" rx="1" fill="#00A4EF" opacity=".9"/>
+                <rect x="17" y="17" width="7" height="7" rx="1" fill="#FFB900" opacity=".9"/>
+            </svg>
+        </button>
+        <div id="taskbar-apps">
+            <!-- Taskbar items populated by JS -->
+        </div>
+        <div id="system-tray">
+            <span id="tray-icons">
+                <svg viewBox="0 0 16 16" width="14" height="14" style="opacity:0.7"><path d="M1 12l3-4 3 2 4-5 4 4v5H1z" fill="#fff"/></svg>
+                <svg viewBox="0 0 16 16" width="14" height="14" style="opacity:0.7"><path d="M8 1a7 7 0 100 14A7 7 0 008 1zm0 2a2 2 0 110 4 2 2 0 010-4zm0 10c-2.2 0-4-1-4-2.5 0-1.5 1.8-2.5 4-2.5s4 1 4 2.5c0 1.5-1.8 2.5-4 2.5z" fill="#fff"/></svg>
+            </span>
+            <div id="clock-display">
+                <span id="clock-time">12:00</span>
+                <span id="clock-date">1/1/2026</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!--               START MENU                    -->
+    <!-- ═══════════════════════════════════════════ -->
+    <div id="start-menu">
+        <div class="start-menu-left">
+            <div class="start-menu-user">
+                <div class="start-user-avatar">
+                    <svg viewBox="0 0 48 48" width="44" height="44">
+                        <circle cx="24" cy="24" r="22" fill="url(#avatarGrad)" stroke="#fff" stroke-width="1.5"/>
+                        <text x="24" y="30" text-anchor="middle" fill="#fff" font-size="16" font-family="Segoe UI" font-weight="bold">SK</text>
+                    </svg>
+                </div>
+                <span class="start-user-name">Soham Kulkarni</span>
+            </div>
+            <div class="start-menu-separator"></div>
+            <ul class="start-menu-items">
+                <li data-window="skills-window">
+                    <span class="smi-icon">📁</span>
+                    <span>My Skills</span>
+                </li>
+                <li data-window="projects-window">
+                    <span class="smi-icon">📄</span>
+                    <span>Projects Archive</span>
+                </li>
+                <li data-window="cmd-window">
+                    <span class="smi-icon">💻</span>
+                    <span>Command Prompt</span>
+                </li>
+                <li data-window="about-window">
+                    <span class="smi-icon">👤</span>
+                    <span>About Me</span>
+                </li>
+            </ul>
+            <div class="start-menu-separator"></div>
+            <ul class="start-menu-items secondary">
+                <li><span class="smi-icon">📂</span><span>Documents</span></li>
+                <li><span class="smi-icon">🖼️</span><span>Pictures</span></li>
+                <li><span class="smi-icon">🎵</span><span>Music</span></li>
+            </ul>
+        </div>
+        <div class="start-menu-right">
+            <h4>Getting Started</h4>
+            <ul>
+                <li data-window="about-window">👤 View Profile</li>
+                <li data-window="skills-window">📂 Explore Skills</li>
+                <li data-window="projects-window">📄 Open Projects</li>
+                <li data-window="cmd-window">💻 Run Terminal</li>
+            </ul>
+            <div class="start-menu-separator"></div>
+            <div class="start-shut-area">
+                <button class="shut-btn" id="shutdown-btn">
+                    <svg viewBox="0 0 16 16" width="14" height="14"><circle cx="8" cy="8" r="6" fill="none" stroke="#fff" stroke-width="1.5"/><line x1="8" y1="2" x2="8" y2="8" stroke="#fff" stroke-width="1.5"/></svg>
+                    Shut down
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
